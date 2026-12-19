@@ -96,7 +96,15 @@ h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.08;margin:
 .nav-links{display:flex;gap:4px;margin-left:auto}
 .nav-links a{text-decoration:none;font-weight:500;padding:10px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
 .nav-links a:hover{background:var(--rose-soft)}
-@media(max-width:640px){.nav-links a.hide-s{display:none}.brand img{height:74px}}
+section[id]{scroll-margin-top:112px}
+@media(max-width:640px){
+  .nav-in{flex-wrap:wrap;gap:2px 10px;padding:6px 0 8px}
+  .brand{min-height:0}
+  .brand img{height:60px}
+  .nav-links{order:3;flex:1 0 100%;margin-left:0;flex-wrap:wrap;justify-content:space-between;gap:2px;border-top:1px solid var(--line);padding-top:6px}
+  .nav-links a{padding:8px 7px;font-size:15px;white-space:nowrap}
+  section[id]{scroll-margin-top:132px}
+}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:12px 24px;border-radius:999px;
